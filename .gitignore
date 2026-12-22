@@ -28,3 +28,8 @@ venv/
 .DS_Store
 Thumbs.db
 *:Zone.Identifier
+
+# Local persistence test data
+.persist_local/
+.bench_local/
+.train_local/
